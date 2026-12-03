@@ -4,6 +4,9 @@
     <BuildType Name="Preview" />
     <BuildType Name="Release" />
   </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
   <Project Path="Example/Example.csproj" />
   <Project Path="NUnitTests/NUnitTests.csproj">
     <BuildType Solution="Preview|*" Project="Release" />

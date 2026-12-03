@@ -1,28 +1,18 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<Authors>Tripp'n Technology, LLC.</Authors>
-		<Company>$(Authors)</Company>
-		<Configurations>Debug;Release;Preview</Configurations>
 		<ContinuousIntegrationBuild>True</ContinuousIntegrationBuild>
-		<Copyright>Copywrite 2022 $(Authors)</Copyright>
+		<Copyright>Copyright 2022 $(Authors)</Copyright>
 		<DebugType>embedded</DebugType>
 		<Description>Manages groups of ToolStripItems</Description>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-		<ImplicitUsings>enable</ImplicitUsings>
 		<IncludeSymbols>False</IncludeSymbols>
-		<Nullable>enable</Nullable>
 		<PackageReadmeFile>readme.md</PackageReadmeFile>
-		<TargetFramework>net9.0-windows</TargetFramework>
 		<UseWindowsForms>true</UseWindowsForms>
 		<Title>TNT Toolstrip Item Manager</Title>
 		<Version>4.0.5</Version>
 	</PropertyGroup>
-
-	<ItemGroup>
-		<PackageReference Include="System.Drawing.Common" Version="9.0.10" />
-	</ItemGroup>
 
 	<ItemGroup>
 		<None Include="docs\readme.md" Pack="true" PackagePath="\" />
